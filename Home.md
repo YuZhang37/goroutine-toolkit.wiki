@@ -17,7 +17,9 @@ Support displaying tree structure with specified root and depth.
 
 
 For Example:
-Hierarchy of goroutines
+
+Hierarchy of goroutines 
+
 ------------------------------------------------- -----main()
                                /                                                     \
                            Server1                                                 Server2
