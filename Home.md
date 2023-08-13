@@ -20,10 +20,16 @@ For Example:
 
 Hierarchy of goroutines 
 
-------------------------------------------------- -----main()
+                                                        main()
+
                                /                                                     \
+
                            Server1                                                 Server2
+
                          /         \                                             /         \
+
                      Heartbeats1   ...                                       Heartbeats2   ...
+
             /                |                                       /             |
+
    Heartbeats1:Server2    Heartbeats2:Server3 ....        Heartbeats2:Server1    Heartbeats2:Server3 ....
