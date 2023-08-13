@@ -32,4 +32,7 @@ Hierarchy of goroutines
 
             /                     \                                            /                 \
 
-   Heartbeats1:Server2()     Heartbeats2:Server3()    ....           Heartbeats2:Server1()   Heartbeats2:Server3() .... 
+   Heartbeats1:Server2()     Heartbeats2:Server3()    ....           Heartbeats2:Server1()   Heartbeats2:Server3() ....
+
+
+More
