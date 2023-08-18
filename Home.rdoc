@@ -8,8 +8,11 @@ Support tree structures of the goroutine hierarchy.
 
 Primitive 2:
 Support tagging goroutines with names and sequence numbers,
+
 *Support auto-increment of sequence numbers
+
 Support explicitly assigning goroutines to a parent process. By default, the parent should be main().
+
 The goroutines whose parents are not main() are called transient goroutines, which will be exited when their parent finishes.
 
 Primitive 3:
@@ -42,5 +45,7 @@ More
 
 
 Compile time services:
+
 to detect deadlocks on locks and channels.
+
 (Not figured out yet)
