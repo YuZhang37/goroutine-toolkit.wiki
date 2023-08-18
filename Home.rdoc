@@ -1,3 +1,6 @@
+
+Runtime toolkit:
+
 Providing primitives for better managing massive goroutines.
 
 Primitive 1: 
@@ -36,3 +39,8 @@ Hierarchy of goroutines
 
 
 More
+
+
+Compile time services:
+to detect deadlocks on locks and channels.
+(Not figured out yet)
