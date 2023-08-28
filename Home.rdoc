@@ -1,3 +1,8 @@
+The goal of this toolkit is to enable programmers to manage goroutines just like the way they manage variables in C/C++.
+Prevent memory leaks by manually releasing goroutines.
+Programmers can group goroutines, just like class grouping related data items.
+By grouping, programmers can shut down all threads in this group, or some part of them.
+Goroutines are named inside the group.
 
 Runtime toolkit:
 
